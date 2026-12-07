@@ -1,0 +1,22 @@
+name: Tell Slack about deployments
+on: status
+permissions: {}
+jobs:
+  slack:
+    if: contains(fromJSON('["success","failure","error"]'), github.event.state) && github.event.context == 'Vercel'
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          DONE_WEBHOOK: ${{ secrets.SLACK_SYSTEM_ACTIONS_WEBHOOK }}
+          FAIL_WEBHOOK: ${{ secrets.SLACK_ALERTS_WEBHOOK }}
+          STATE: ${{ github.event.state }}
+          NAME: the landing page
+          SHA: ${{ github.event.sha }}
+          LOGS: ${{ github.event.target_url }}
+        run: |
+          # Failures go to the alerts channel, successes to system actions.
+          if [ "$STATE" = success ]; then url="$DONE_WEBHOOK" text="Deployed $NAME (${SHA:0:7})"
+          else url="$FAIL_WEBHOOK" text="Deploy FAILED: $NAME (${SHA:0:7}) ${LOGS}"
+          fi
+          if [ -z "$url" ]; then echo "No Slack webhook secret set"; exit 0; fi
+          jq -n --arg text "$text" '{text: $text}' | curl -sS --fail -H 'content-type: application/json' --data @- "$url"
