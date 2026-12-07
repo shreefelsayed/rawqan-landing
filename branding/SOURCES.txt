@@ -1,0 +1,22 @@
+Rwaqan brand proposal: where everything shipped here came from.
+
+Fonts (fonts/)
+  Tajawal Regular, Medium, Bold, version 1.700, (c) 2017 Boutros International,
+  SIL Open Font License 1.1 (fonts/OFL.txt). Byte-for-byte copies of the files the
+  project already ships in admin-portal/src/fonts/.
+
+Raster images
+  icons/app-icon-customer-1024.png      rendered from icons/app-icon-customer.svg
+  icons/app-icon-supermarket-1024.png   rendered from icons/app-icon-supermarket.svg
+  Both by source/build.mjs, using sharp. No photographs, stock art or generated imagery.
+
+Vector files
+  logo/, icons/*.svg, img/pattern-*.svg, img/bag.svg
+      drawn by coordinates in source/build.mjs. No font outlines are used.
+  img/sample-store-panel.svg, img/sample-store-panel-indigo.svg
+      the project's own store panel (admin-portal/src/panel.js), made-up codes Kq7mNp2RtW
+      and ZZZZZZZZZZ.
+  img/sample-qr.svg
+      made with the qrcode package; encodes https://rawqan-landing.vercel.app/branding
+
+Rebuild:  node "Landing Page/branding/source/build.mjs"   (from the project root)
