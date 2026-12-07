@@ -1,7 +1,7 @@
 # Rwaqan — Landing Page
 
-A fast, modern, SEO- and CRO-optimized marketing site for **Rwaqan (رواقان)**, the Egyptian
-marketplace app for shopping local stores and brands with delivery.
+A fast, modern, SEO- and CRO-optimized marketing site for **Rwaqan (روقان)**, the Egyptian
+app for ordering from your own supermarket.
 
 Static site — no build step. Just host the folder (or open `index.html`).
 
@@ -56,21 +56,15 @@ assets/                 Favicons, logos, social image
 
 ## Languages
 - English at `/` and Arabic at `/ar/`, cross-linked with the header language pill and
-  `hreflang` tags. The Arabic page is right-to-left (`dir="rtl"`) and uses the Cairo webfont.
+  `hreflang` tags. The Arabic page is right-to-left (`dir="rtl"`) and uses the Tajawal webfont.
 - The shared `styles.css` uses CSS logical properties, so both directions share one stylesheet.
 
-## What's already real (pulled from the app source)
-- **Brand name, logo & colors** — green `#019B1A`, gold `#FEBA22`, from the Customer app assets.
-- **Product story** — browse & buy from stores and brands; cart with stock checks; wishlist;
-  search & sorting; discount vouchers; deliver-now/scheduled; order tracking & history;
-  maps & addresses; push notifications; Arabic/English; Google/Apple/email sign-in.
-- **Payments** — Cash on Delivery + online card (Visa/Mastercard) via **Kashier**.
-- **Seller side** — product management; order flow (new → accepted → ready → out for delivery →
-  delivered); courier handoff; order commission; in-app wallet (deposit/withdraw).
-- **Market** — Egypt, EGP pricing.
-- **Google Play links** — wired to the real package IDs:
-  - Shoppers: `com.rwaqan.customer`
-  - Sellers: `com.rwaqan.seller`
+## What the pages describe
+- Customers add a supermarket by scanning its QR code, then order for delivery or pickup, paid in cash.
+- Supermarkets use Rwaqan Seller: barcode products, stock, app orders, counter sales, reports, QR card.
+- Egypt, EGP, Arabic and English. The phone screens on the page are sample data.
+- Google Play packages: customers `com.rwaqan.customer`, supermarkets `com.rwaqan.seller`.
+- The privacy, terms and account deletion pages still describe the previous app.
 
 ## Google Play — account deletion URL
 Use: `https://rwaqan.com/delete-account/` (Arabic: `/ar/delete-account/`).
@@ -93,5 +87,5 @@ Use: `https://rwaqan.com/delete-account/` (Arabic: `/ar/delete-account/`).
 ## CRO notes
 - Primary CTA ("Get the app" / store badges) repeated in nav, hero, and closing band.
 - Sticky header keeps the CTA in reach; mobile hamburger for small screens.
-- Trust signals up high: payment methods, bilingual, Egypt-wide delivery.
-- Clear 3-step "how it works" and a dedicated seller CTA for the two-sided marketplace.
+- Trust signals up high: cash only, delivery or pickup, bilingual.
+- Clear 3-step "how it works" and a dedicated button for supermarkets.

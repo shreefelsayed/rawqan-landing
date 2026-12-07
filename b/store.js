@@ -7,9 +7,9 @@
 
   var i18n = {
     en: {
-      eyebrow: "Store on Rwaqan",
-      defaultTitle: "Open this store in the app",
-      subtitle: "Get the Rwaqan customer app to browse products, order, and track delivery.",
+      eyebrow: "Supermarket on Rwaqan",
+      defaultTitle: "Add this supermarket in the app",
+      subtitle: "Get the Rwaqan app to order from this supermarket: delivery or pickup, paid in cash.",
       openApp: "Open in Rwaqan",
       getItOn: "Get it on",
       downloadOn: "Download on the",
@@ -17,30 +17,30 @@
       playAria: "Get Rwaqan on Google Play",
       iosAria: "Download Rwaqan on the App Store",
       missingTitle: "Store unavailable",
-      missingSub: "This store link is missing or no longer available. You can still download Rwaqan and explore other stores.",
+      missingSub: "This store link is missing or no longer available. Ask your supermarket for its current QR code.",
       metaId: "Store ID: {id}",
       pageTitle: "{name} — Rwaqan",
-      unnamedTitle: "A Rwaqan storefront",
-      unnamedSub: "Install or open the Rwaqan app to browse this store. We’ll remember this link after install when possible.",
-      copiedHint: "Store link saved for after install"
+      unnamedTitle: "A supermarket on Rwaqan",
+      unnamedSub: "Open the Rwaqan app to add it. If you are installing the app now, scan the code again afterwards.",
+      copiedHint: "After installing, scan the code again"
     },
     ar: {
-      eyebrow: "متجر على رواقان",
-      defaultTitle: "افتح هذا المتجر في التطبيق",
-      subtitle: "حمّل تطبيق رواقان للمتسوّقين لتصفح المنتجات والطلب وتتبع التوصيل.",
-      openApp: "افتح في رواقان",
+      eyebrow: "سوبر ماركت على روقان",
+      defaultTitle: "ضيف السوبر ماركت ده في التطبيق",
+      subtitle: "حمّل تطبيق روقان واطلب من السوبر ماركت ده: توصيل أو استلام، والدفع كاش.",
+      openApp: "افتح في روقان",
       getItOn: "احصل عليه من",
       downloadOn: "حمّله من",
-      aboutLink: "ما هو رواقان؟",
-      playAria: "حمّل رواقان من Google Play",
-      iosAria: "حمّل رواقان من App Store",
+      aboutLink: "ما هو روقان؟",
+      playAria: "حمّل روقان من Google Play",
+      iosAria: "حمّل روقان من App Store",
       missingTitle: "المتجر غير متاح",
-      missingSub: "رابط المتجر غير موجود أو لم يعد متاحًا. يمكنك تحميل رواقان واستكشاف متاجر أخرى.",
+      missingSub: "رابط المتجر غير موجود أو لم يعد متاحًا. اطلب من السوبر ماركت الكود الحالي.",
       metaId: "معرّف المتجر: {id}",
-      pageTitle: "{name} — رواقان",
-      unnamedTitle: "واجهة متجر على رواقان",
-      unnamedSub: "ثبّت أو افتح تطبيق رواقان لتصفح هذا المتجر. سنحاول تذكّر الرابط بعد التثبيت.",
-      copiedHint: "تم حفظ رابط المتجر لبعد التثبيت"
+      pageTitle: "{name} — روقان",
+      unnamedTitle: "سوبر ماركت على روقان",
+      unnamedSub: "افتح تطبيق روقان عشان تضيفه. ولو بتنزّل التطبيق دلوقتي، امسح الكود تاني بعدها.",
+      copiedHint: "بعد التثبيت امسح الكود تاني"
     }
   };
 
