@@ -2,67 +2,67 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://rwaqan.com/</loc>
+    <loc>https://rawqan-landing.vercel.app/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://rwaqan.com/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://rwaqan.com/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://rwaqan.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rawqan-landing.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rawqan-landing.vercel.app/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rawqan-landing.vercel.app/"/>
   </url>
   <url>
-    <loc>https://rwaqan.com/ar/</loc>
+    <loc>https://rawqan-landing.vercel.app/ar/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://rwaqan.com/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://rwaqan.com/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://rwaqan.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rawqan-landing.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rawqan-landing.vercel.app/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rawqan-landing.vercel.app/"/>
   </url>
   <url>
-    <loc>https://rwaqan.com/privacy/</loc>
+    <loc>https://rawqan-landing.vercel.app/privacy/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://rwaqan.com/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://rwaqan.com/ar/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://rwaqan.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rawqan-landing.vercel.app/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rawqan-landing.vercel.app/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rawqan-landing.vercel.app/privacy/"/>
   </url>
   <url>
-    <loc>https://rwaqan.com/ar/privacy/</loc>
+    <loc>https://rawqan-landing.vercel.app/ar/privacy/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://rwaqan.com/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://rwaqan.com/ar/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://rwaqan.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rawqan-landing.vercel.app/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rawqan-landing.vercel.app/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rawqan-landing.vercel.app/privacy/"/>
   </url>
   <url>
-    <loc>https://rwaqan.com/terms/</loc>
+    <loc>https://rawqan-landing.vercel.app/terms/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://rwaqan.com/terms/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://rwaqan.com/ar/terms/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://rwaqan.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rawqan-landing.vercel.app/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rawqan-landing.vercel.app/ar/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rawqan-landing.vercel.app/terms/"/>
   </url>
   <url>
-    <loc>https://rwaqan.com/ar/terms/</loc>
+    <loc>https://rawqan-landing.vercel.app/ar/terms/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://rwaqan.com/terms/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://rwaqan.com/ar/terms/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://rwaqan.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rawqan-landing.vercel.app/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rawqan-landing.vercel.app/ar/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rawqan-landing.vercel.app/terms/"/>
   </url>
   <url>
-    <loc>https://rwaqan.com/delete-account/</loc>
+    <loc>https://rawqan-landing.vercel.app/delete-account/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://rwaqan.com/delete-account/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://rwaqan.com/ar/delete-account/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://rwaqan.com/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rawqan-landing.vercel.app/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rawqan-landing.vercel.app/ar/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rawqan-landing.vercel.app/delete-account/"/>
   </url>
   <url>
-    <loc>https://rwaqan.com/ar/delete-account/</loc>
+    <loc>https://rawqan-landing.vercel.app/ar/delete-account/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://rwaqan.com/delete-account/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://rwaqan.com/ar/delete-account/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://rwaqan.com/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rawqan-landing.vercel.app/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rawqan-landing.vercel.app/ar/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rawqan-landing.vercel.app/delete-account/"/>
   </url>
 </urlset>

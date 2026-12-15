@@ -67,10 +67,10 @@ assets/                 Favicons, logos, social image
 - The privacy, terms and account deletion pages still describe the previous app.
 
 ## Google Play — account deletion URL
-Use: `https://rwaqan.com/delete-account/` (Arabic: `/ar/delete-account/`).
+Use: `https://rawqan-landing.vercel.app/delete-account/` (Arabic: `/ar/delete-account/`).
 
 ## ⚠️ Before going live — replace these placeholders
-1. **Domain** — all `https://rwaqan.com/` references (canonical, OG, hreflang, sitemap, robots,
+1. **Domain** — all `https://rawqan-landing.vercel.app/` references (canonical, OG, hreflang, sitemap, robots,
    JSON-LD). Swap for the production domain if different.
 2. **Support email** — pages currently use the app contact email
    (`khazeen.elbait.alex@gmail.com`). Swap for a branded address if you have one.
