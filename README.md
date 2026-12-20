@@ -1,6 +1,6 @@
-# Rwaqan — Landing Page
+# AMA — Landing Page
 
-A fast, modern, SEO- and CRO-optimized marketing site for **Rwaqan (روقان)**, the Egyptian
+A fast, modern, SEO- and CRO-optimized marketing site for **AMA (AMA)**, the Egyptian
 app for ordering from your own supermarket.
 
 Static site — no build step. Just host the folder (or open `index.html`).
@@ -61,7 +61,7 @@ assets/                 Favicons, logos, social image
 
 ## What the pages describe
 - Customers add a supermarket by scanning its QR code, then order for delivery or pickup, paid in cash.
-- Supermarkets use Rwaqan Seller: barcode products, stock, app orders, counter sales, reports, QR card.
+- Supermarkets use AMA Seller: barcode products, stock, app orders, counter sales, reports, QR card.
 - Egypt, EGP, Arabic and English. The phone screens on the page are sample data.
 - Google Play packages: customers `com.rwaqan.customer`, supermarkets `com.rwaqan.seller`.
 - The privacy, terms and account deletion pages still describe the previous app.

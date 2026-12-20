@@ -7,39 +7,39 @@
 
   var i18n = {
     en: {
-      eyebrow: "Supermarket on Rwaqan",
+      eyebrow: "Supermarket on AMA",
       defaultTitle: "Add this supermarket in the app",
-      subtitle: "Get the Rwaqan app to order from this supermarket: delivery or pickup, paid in cash.",
-      openApp: "Open in Rwaqan",
+      subtitle: "Get the AMA app to order from this supermarket: delivery or pickup, paid in cash.",
+      openApp: "Open in AMA",
       getItOn: "Get it on",
       downloadOn: "Download on the",
-      aboutLink: "What is Rwaqan?",
-      playAria: "Get Rwaqan on Google Play",
-      iosAria: "Download Rwaqan on the App Store",
+      aboutLink: "What is AMA?",
+      playAria: "Get AMA on Google Play",
+      iosAria: "Download AMA on the App Store",
       missingTitle: "Store unavailable",
       missingSub: "This store link is missing or no longer available. Ask your supermarket for its current QR code.",
       metaId: "Store ID: {id}",
-      pageTitle: "{name} — Rwaqan",
-      unnamedTitle: "A supermarket on Rwaqan",
-      unnamedSub: "Open the Rwaqan app to add it. If you are installing the app now, scan the code again afterwards.",
+      pageTitle: "{name} — AMA",
+      unnamedTitle: "A supermarket on AMA",
+      unnamedSub: "Open the AMA app to add it. If you are installing the app now, scan the code again afterwards.",
       copiedHint: "After installing, scan the code again"
     },
     ar: {
-      eyebrow: "سوبر ماركت على روقان",
+      eyebrow: "سوبر ماركت على AMA",
       defaultTitle: "ضيف السوبر ماركت ده في التطبيق",
-      subtitle: "حمّل تطبيق روقان واطلب من السوبر ماركت ده: توصيل أو استلام، والدفع كاش.",
-      openApp: "افتح في روقان",
+      subtitle: "حمّل تطبيق AMA واطلب من السوبر ماركت ده: توصيل أو استلام، والدفع كاش.",
+      openApp: "افتح في AMA",
       getItOn: "احصل عليه من",
       downloadOn: "حمّله من",
-      aboutLink: "ما هو روقان؟",
-      playAria: "حمّل روقان من Google Play",
-      iosAria: "حمّل روقان من App Store",
+      aboutLink: "ما هو AMA؟",
+      playAria: "حمّل AMA من Google Play",
+      iosAria: "حمّل AMA من App Store",
       missingTitle: "المتجر غير متاح",
       missingSub: "رابط المتجر غير موجود أو لم يعد متاحًا. اطلب من السوبر ماركت الكود الحالي.",
       metaId: "معرّف المتجر: {id}",
-      pageTitle: "{name} — روقان",
-      unnamedTitle: "سوبر ماركت على روقان",
-      unnamedSub: "افتح تطبيق روقان عشان تضيفه. ولو بتنزّل التطبيق دلوقتي، امسح الكود تاني بعدها.",
+      pageTitle: "{name} — AMA",
+      unnamedTitle: "سوبر ماركت على AMA",
+      unnamedSub: "افتح تطبيق AMA عشان تضيفه. ولو بتنزّل التطبيق دلوقتي، امسح الكود تاني بعدها.",
       copiedHint: "بعد التثبيت امسح الكود تاني"
     }
   };
@@ -134,7 +134,7 @@
     var deepLink = BASE + "/b/" + encodeURIComponent(storeId);
     var displayName = previewName || dict.unnamedTitle;
     nameEl.textContent = displayName;
-    document.title = dict.pageTitle.replace("{name}", previewName || "Rwaqan");
+    document.title = dict.pageTitle.replace("{name}", previewName || "AMA");
     if (!previewName) {
       subEl.textContent = dict.unnamedSub;
     }
@@ -189,7 +189,7 @@
     } else {
       nameEl.textContent = dict.unnamedTitle;
       subEl.textContent = dict.unnamedSub;
-      document.title = dict.pageTitle.replace("{name}", "Rwaqan");
+      document.title = dict.pageTitle.replace("{name}", "AMA");
     }
     if (storeId) {
       metaEl.textContent = dict.metaId.replace("{id}", storeId);
