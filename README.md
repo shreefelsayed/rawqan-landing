@@ -1,6 +1,6 @@
 # AMA — Landing Page
 
-A fast, modern, SEO- and CRO-optimized marketing site for **AMA (AMA)**, the Egyptian
+A fast, modern, SEO- and CRO-optimized marketing site for **AMA**, the Egyptian
 app for ordering from your own supermarket.
 
 Static site — no build step. Just host the folder (or open `index.html`).
