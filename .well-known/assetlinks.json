@@ -1,13 +1,15 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.rwaqan.customer",
       "sha256_cert_fingerprints": [
-        "REPLACE_WITH_PLAY_APP_SIGNING_SHA256"
+        "60:4E:B6:49:26:10:91:5C:25:2B:28:0A:CA:52:89:58:4D:75:4D:BD:A8:A4:68:CA:72:B2:A5:3D:CF:42:E7:47",
+        "CA:70:01:84:F9:4A:9A:78:7D:BC:40:22:D0:70:46:72:46:65:96:82:8E:70:0C:AE:61:7D:F7:62:D2:48:95:EC"
       ]
     }
   }
 ]
-

@@ -36,16 +36,12 @@ assets/                 Favicons, logos, social image
 - **Association files** (must be live on the same host):
   - `/.well-known/apple-app-site-association` — team `7U37S34SQ4`, bundle `com.armjld.rwqanCustomer`, paths `/b/*`
   - `/.well-known/assetlinks.json` — package `com.rwaqan.customer`
-- **SHA-256 fingerprint placeholder (blocks Android App Links until set):**
-  `.well-known/assetlinks.json` still contains `REPLACE_WITH_PLAY_APP_SIGNING_SHA256`.
-  Do **not** invent a fingerprint. Replace it with the real value from:
-  1. [Play Console](https://play.google.com/console) → app `com.rwaqan.customer`
-  2. **App integrity** → **App signing** → **App signing key certificate** → SHA-256
-  3. Paste colon-separated or continuous hex as Play shows it (Digital Asset Links accepts both)
-  4. Redeploy Landing (`vercel --prod` from this folder)
-  5. Verify: `https://digitalassetlinks.googleapis.com/v1/statements:list?source.web.site=https://rawqan-landing.vercel.app&relation=delegate_permission/common.handle_all_urls`
-  Optional: also add your **upload key** SHA-256 for local/debug APKs.
-  Until this is set, Android will open the browser interstitial instead of the app; iOS AASA is unaffected.
+- **Android App Links fingerprints:** `.well-known/assetlinks.json` holds the local **release** and **debug** key SHA-256s, so our own APKs
+  open `/b/*` links in the app. **Add the Play App Signing key too** (Play Console → app `com.rwaqan.customer` → App integrity → App signing
+  → App signing key certificate → SHA-256) before shipping through Play: Play installs are re-signed with it. Keep the two local ones.
+  Redeploy by pushing; verify at
+  `https://digitalassetlinks.googleapis.com/v1/statements:list?source.web.site=https://rawqan-landing.vercel.app&relation=delegate_permission/common.handle_all_urls`.
+  Until the Play key is added, Play-installed builds open the browser interstitial instead of the app; iOS AASA is unaffected.
 - **M1b deferred handoff:** the interstitial copies `https://rawqan-landing.vercel.app/b/{id}` to
   the clipboard on load / store-badge tap, and Play badges include
   `referrer=utm_source=qr&utm_medium=store&utm_content={id}`. The Customer app consumes clipboard
