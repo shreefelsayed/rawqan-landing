@@ -22,7 +22,8 @@
       pageTitle: "{name} — AMA",
       unnamedTitle: "A supermarket on AMA",
       unnamedSub: "Open the AMA app to add it. If you are installing the app now, scan the code again afterwards.",
-      copiedHint: "After installing, scan the code again"
+      copiedHint: "After installing, scan the code again",
+      scanAgain: "On iPhone, scan the code again with your camera and AMA opens. Or type this code in the app: {id}"
     },
     ar: {
       eyebrow: "سوبر ماركت على AMA",
@@ -40,7 +41,8 @@
       pageTitle: "{name} — AMA",
       unnamedTitle: "سوبر ماركت على AMA",
       unnamedSub: "افتح تطبيق AMA عشان تضيفه. ولو بتنزّل التطبيق دلوقتي، امسح الكود تاني بعدها.",
-      copiedHint: "بعد التثبيت امسح الكود تاني"
+      copiedHint: "بعد التثبيت امسح الكود تاني",
+      scanAgain: "على الآيفون، امسح الكود تاني بالكاميرا وAMA هيفتح. أو اكتب الكود ده في التطبيق: {id}"
     }
   };
 
@@ -147,8 +149,6 @@
       coverEl.style.backgroundImage = 'url("' + previewCover.replace(/["'()\\]/g, "") + '")';
     }
 
-    openBtn.href = deepLink;
-
     // M1b: stash store URL so a fresh install can resume after download.
     stashClipboard(deepLink);
 
@@ -167,8 +167,20 @@
       });
     });
 
-    openBtn.addEventListener("click", function () {
+    // A page cannot open an app through a link to its own address: the browser just loads the page again.
+    // Set after the store badges above, which are found by the Play address this one also carries.
+    // Android can be told which app to open; an iPhone needs the code scanned (or typed) again.
+    var android = /Android/i.test(navigator.userAgent);
+    openBtn.href = android
+      ? deepLink.replace("https:", "intent:") + "#Intent;scheme=https;package=com.rwaqan.customer;S.browser_fallback_url=" +
+        encodeURIComponent(playUrlForStore(storeId)) + ";end"
+      : deepLink;
+
+    openBtn.addEventListener("click", function (e) {
       stashClipboard(deepLink);
+      if (android) return;
+      e.preventDefault();
+      showCopiedHint({ copiedHint: dict.scanAgain.replace("{id}", storeId) });
     });
 
     // Do NOT auto-navigate to the same HTTPS URL — when App Links are unverified
